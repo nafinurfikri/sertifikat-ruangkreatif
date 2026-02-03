@@ -1,0 +1,1305 @@
+[25-Apr-2024 06:33:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 06:33:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 06:33:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 06:35:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 18:35:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 22:25:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[25-Apr-2024 22:25:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 01:31:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[26-Apr-2024 11:35:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'kwkanpbi_sertifikat'@'localhost' (using password: YES) in /home2/ruangkre/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home2/ruangkre/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'kwkanpbi_sertif...', 'jangandibuka', 'kwkanpbi_sertif...')
+#1 /home2/ruangkre/public_html/sertifikat/header.php(8): include('/home2/ruangkre...')
+#2 /home2/ruangkre/public_html/sertifikat/index.php(1): include('/home2/ruangkre...')
+#3 {main}
+  thrown in /home2/ruangkre/public_html/sertifikat/koneksi.php on line 3
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 0.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 2.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 3.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 4.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 5.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 6.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 7.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 8.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 9.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 10.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 11.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 12.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 140
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 0.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 1.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 2.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 3.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 4.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 5.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 6.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 7.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 8.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 9.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 10.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 11.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 12.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 13.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 14.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 15.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 16.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 17.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 18.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 19.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 20.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[30-Apr-2024 08:01:10 UTC] PHP Deprecated:  Implicit conversion from float 21.5 to int loses precision in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrencode.php on line 144
+[19-May-2024 17:20:20 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[03-Jun-2024 10:05:43 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:05:50 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:06:02 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:06:31 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:07:13 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:07:17 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:07:27 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:08:11 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:08:13 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:08:49 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:08:52 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:09:08 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:09:10 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:10:27 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:10:30 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:10:35 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:12:17 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:12:20 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:12:41 UTC] PHP Warning:  imagepng(temp/RKS/WS/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[03-Jun-2024 10:12:54 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 09:43:18 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 11:06:49 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 11:07:11 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 14:10:06 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 14:10:30 UTC] PHP Warning:  imagepng(temp/RK/INT/001.png): Failed to open stream: No such file or directory in /home2/ruangkre/public_html/sertifikat/phpqrcode/qrimage.php on line 43
+[04-Jun-2024 17:06:11 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[05-Jun-2024 18:03:22 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[06-Jun-2024 10:33:52 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[06-Jun-2024 10:33:52 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[25-Jun-2024 09:47:03 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[25-Jun-2024 09:47:03 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[28-Jun-2024 06:19:49 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[28-Jun-2024 06:19:49 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[03-Jul-2024 14:02:55 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[03-Jul-2024 14:02:55 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[05-Jul-2024 00:27:16 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[06-Jul-2024 09:06:49 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[06-Jul-2024 09:06:49 UTC] PHP Warning:  Undefined array key "noijazah" in /home2/ruangkre/public_html/sertifikat/cek.php on line 50
+[15-Aug-2024 12:18:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:19:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:20:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:20:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:21:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:21:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:21:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:24:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 12:47:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 13:07:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 13:07:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 16:47:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 20:16:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[15-Aug-2024 20:16:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 06:43:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruangkre_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruangkre_sertif...', 'jangandibuka', 'ruangkre_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:00:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/header.php(8): include('/home/ruas6228/...')
+#2 /home/ruas6228/public_html/sertifikat/index.php(1): include('/home/ruas6228/...')
+#3 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/cek.php(2): include('/home/ruas6228/...')
+#2 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:01:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/cek.php(2): include('/home/ruas6228/...')
+#2 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:03:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/cek.php(2): include('/home/ruas6228/...')
+#2 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:03:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php:3
+Stack trace:
+#0 /home/ruas6228/public_html/sertifikat/koneksi.php(3): mysqli_connect('localhost', 'ruas6228_sertif...', 'jangandibuka', 'ruas6228_sertif...')
+#1 /home/ruas6228/public_html/sertifikat/cek.php(2): include('/home/ruas6228/...')
+#2 {main}
+  thrown in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:03:47 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:03:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 50
+[16-Aug-2024 07:03:47 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:03:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[16-Aug-2024 07:03:55 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:03:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 50
+[16-Aug-2024 07:03:55 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:03:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[16-Aug-2024 07:05:07 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 50
+[16-Aug-2024 07:05:07 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:05:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[16-Aug-2024 07:05:10 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:12 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:13 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:19 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'ruas6228_sertifikat'@'localhost' (using password: YES) in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[16-Aug-2024 07:05:19 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 50
+[16-Aug-2024 07:05:19 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:05:19 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[16-Aug-2024 07:08:04 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:08:04 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[16-Aug-2024 07:08:14 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 51
+[16-Aug-2024 07:08:14 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 53
+[27-Sep-2024 16:29:48 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[01-Jul-2025 15:08:54 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Jul-2025 04:42:30 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Jul-2025 04:42:31 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Jul-2025 13:49:15 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Jul-2025 13:49:15 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[27-Jul-2025 14:47:49 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): No such file or directory in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[27-Jul-2025 14:47:55 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): No such file or directory in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[24-Oct-2025 15:32:34 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/2002): Resource temporarily unavailable in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[07-Nov-2025 22:34:20 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 04:11:14 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 05:52:04 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 05:52:52 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:50:17 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:50:17 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:50:17 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:50:17 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:50:19 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:50:19 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:50:19 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:50:19 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:50:28 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:50:28 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:50:28 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:50:28 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:50:37 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:50:37 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:50:37 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:50:37 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:51:39 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:51:39 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:51:39 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:51:39 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:51:42 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:51:42 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:51:42 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:51:42 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:51:43 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:51:43 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:51:43 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:51:43 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:52:06 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:06 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:52:06 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:52:06 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:52:10 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:10 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 64
+[08-Nov-2025 09:52:10 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 65
+[08-Nov-2025 09:52:10 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/login-admin.php on line 66
+[08-Nov-2025 09:52:11 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:11 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 54
+[08-Nov-2025 09:52:11 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 55
+[08-Nov-2025 09:52:11 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 57
+[08-Nov-2025 09:52:40 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:40 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 54
+[08-Nov-2025 09:52:40 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 55
+[08-Nov-2025 09:52:40 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 57
+[08-Nov-2025 09:52:45 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:45 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 54
+[08-Nov-2025 09:52:45 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 55
+[08-Nov-2025 09:52:45 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 57
+[08-Nov-2025 09:52:48 Asia/Jakarta] PHP Warning:  mysqli_connect(): (08004/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:52:48 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 54
+[08-Nov-2025 09:52:48 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 55
+[08-Nov-2025 09:52:48 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 57
+[08-Nov-2025 09:55:27 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[08-Nov-2025 09:55:27 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/cek.php on line 54
+[08-Nov-2025 09:55:27 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 55
+[08-Nov-2025 09:55:27 Asia/Jakarta] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/cek.php on line 57
+[21-Jan-2026 13:37:50 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
+[21-Jan-2026 13:37:50 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, boolean given in /home/ruas6228/public_html/sertifikat/data_mahasiswa.php on line 30
+[21-Jan-2026 13:37:50 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/ruas6228/public_html/sertifikat/data_mahasiswa.php on line 32
+[21-Jan-2026 13:37:50 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1040): Too many connections in /home/ruas6228/public_html/sertifikat/koneksi.php on line 3
